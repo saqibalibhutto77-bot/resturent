@@ -1,0 +1,58 @@
+
+
+:root{
+  --primary:#b83227;
+  --accent:#f6e8e3;
+  --text:#222;
+  --muted:#555;
+  --max-width:1000px;
+}
+
+*{box-sizing:border-box}
+
+body{font-family:Segoe UI, Tahoma, Geneva, Verdana, sans-serif;margin:0;color:var(--text);background:#fff8f6}
+.container{max-width:var(--max-width);margin:40px auto;padding:24px;background:white;border-radius:12px;box-shadow:0 6px 20px rgba(0,0,0,0.06)}
+
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+
+.brand{display:flex;align-items:center;gap:12px}
+
+.logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--primary),#ff7b6b);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+
+nav a{margin-left:14px;text-decoration:none;color:var(--muted);font-weight:600}
+
+nav a.active{color:var(--primary)}
+
+.hero{display:flex;gap:24px;align-items:center;margin-top:18px}
+.hero img{width:220px;height:140px;object-fit:cover;border-radius:10px}
+
+.hero .lead{font-size:18px;color:var(--muted)}
+
+.section-title{margin-top:28px;margin-bottom:8px;font-size:20px;color:var(--primary)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:12px}
+
+.card{padding:14px;border-radius:10px;border:1px solid #f1d9d7;background:linear-gradient(180deg,#fff,#fff7f6)}
+
+.card h4{margin:0 0 6px 0}
+
+.price{float:right;font-weight:700;color:var(--primary)}
+
+.footer{margin-top:28px;padding-top:18px;border-top:1px dashed #f1d9d7;color:var(--muted);font-size:14px}
+
+
+.contact-list{list-style:none;padding:0;margin:8px 0 0 0}
+.contact-list li{margin-bottom:6px}
+
+@media (max-width:700px){.hero{flex-direction:column}.hero img{width:100%;height:180px}}
+
+.page-margin{margin:40px}
+
+
+.form-row{display:flex;gap:10px}
+.form-row .half{flex:1}
+input,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #eee}
+button.cta{background:var(--primary);color:white;padding:10px 16px;border-radius:8px;border:0;font-weight:700}
+
+
+.mobile-nav{display:none}
+@media(max-width:520px){nav{display:none}.mobile-nav{display:block}}
